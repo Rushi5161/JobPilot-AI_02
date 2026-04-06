@@ -10,7 +10,7 @@ connectToDB();
 const PORT = process.env.PORT || 3000;
 
 app.use(cors({
-  origin: ["http://localhost:5173", "https://job-pilot-ai-7660.vercel.app"],
+  origin: true, // reflect request origin, allowing all origins
   credentials: true
 }));
 
